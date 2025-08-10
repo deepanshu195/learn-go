@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package greet;
+
+option go_package = "learn-go/greet/proto;greetpb";
+
+message GreetRequest {
+    string name =1;
+}
+
+message GreetResponse {
+   string data =1;
+}
+
+
+service Greet {
+    rpc krde(GreetRequest)  returns (GreetResponse);
+}
